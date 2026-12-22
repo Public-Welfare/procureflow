@@ -82,7 +82,7 @@ Alternative failure demo: after approval, simulate a selected-supplier outage. C
 
 Choose **Missing details** in the new-request form to demonstrate clarification. Add a whole-number quantity, INR ceiling, and future deadline in the clarification box.
 
-If something breaks or a step feels unclear, [report demo feedback](https://github.com/Navigam1108/procureflow/issues/new?template=demo-feedback.yml) with the sample request, the steps you took, and the result you expected.
+If something breaks or a step feels unclear, [report demo feedback](https://github.com/Public-Welfare/procureflow/issues/new?template=demo-feedback.yml) with the sample request, the steps you took, and the result you expected.
 
 ## What is implemented
 
