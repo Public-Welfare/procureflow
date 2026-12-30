@@ -10,7 +10,7 @@ from app.db import Budget, Offer, Order, PurchaseRequest
 from app.schemas import NewRequest, Spec
 from app.service import ProcurementService
 
-OWNER = 'pratham@procureflow.demo'
+OWNER = 'tanay@procureflow.demo'
 APPROVER = 'maya@procureflow.demo'
 
 

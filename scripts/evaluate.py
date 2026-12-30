@@ -40,7 +40,7 @@ with tempfile.TemporaryDirectory(prefix='procureflow-eval-') as directory:
             service.simulate('OFF-101', False)
         spec = Spec(category='laptop', quantity=case.get('quantity'), budget_limit=case.get('budget_limit', 1500000), min_ram_gb=case.get('min_ram_gb', 16), location='Bengaluru', deadline=(today() + timedelta(days=case.get('days', 21))).isoformat())
         start = time.perf_counter()
-        request = service.create(NewRequest(title=case['name'], description='Equipment for the engineering team.', spec=spec), 'pratham@procureflow.demo')
+        request = service.create(NewRequest(title=case['name'], description='Equipment for the engineering team.', spec=spec), 'tanay@procureflow.demo')
         passed = request['status'] == case['expected'] and (not case.get('offer') or request['quote']['id'] == case['offer'])
         if case.get('offer'):
             service.review(request['id'], request['revision'], 'approve', 'maya@procureflow.demo')

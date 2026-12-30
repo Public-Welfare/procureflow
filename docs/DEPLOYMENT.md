@@ -63,7 +63,7 @@ A freely accessible live-mode demo lets visitors consume your inference quota. F
 1. Open the frontend; allow the Render API about one minute to wake from idle. The UI provides a readable retry message if the provider returns an HTML wake-up page.
 2. Create a future-dated request; inspect policy eligibility and supplier comparisons.
 3. Switch to Maya, select another eligible supplier with a reason, and approve the new exact proposal.
-4. Return to Pratham, confirm Maya's shared choice and note, and create the sandbox order.
+4. Return to Tanay, confirm Maya's shared choice and note, and create the sandbox order.
 5. Refresh, redeploy the API, and confirm the order is still present in Neon.
 6. Verify repeated order submission returns the existing order and does not reserve stock/budget twice.
 

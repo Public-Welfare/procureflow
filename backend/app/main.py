@@ -19,7 +19,7 @@ def actor(request: Request):
     if authorization.startswith('Bearer '):
         token = authorization[7:]
         if settings.requester_token and secrets.compare_digest(token, settings.requester_token):
-            return {'role': 'requester', 'email': 'pratham@procureflow.demo', 'name': 'Pratham Prajapati'}
+            return {'role': 'requester', 'email': 'tanay@procureflow.demo', 'name': 'Tanay Agrawal'}
         if settings.approver_token and secrets.compare_digest(token, settings.approver_token):
             return {'role': 'approver', 'email': 'maya@procureflow.demo', 'name': 'Maya Shah'}
         raise HTTPException(401, 'Invalid API token')
@@ -30,7 +30,7 @@ def actor(request: Request):
         role = 'requester'
     if role not in ('requester', 'approver'):
         raise HTTPException(401, 'Sign in to continue')
-    return {'role': role, 'email': 'pratham@procureflow.demo' if role == 'requester' else 'maya@procureflow.demo', 'name': 'Pratham Prajapati' if role == 'requester' else 'Maya Shah'}
+    return {'role': role, 'email': 'tanay@procureflow.demo' if role == 'requester' else 'maya@procureflow.demo', 'name': 'Tanay Agrawal' if role == 'requester' else 'Maya Shah'}
 
 
 def requester(user=Depends(actor)):

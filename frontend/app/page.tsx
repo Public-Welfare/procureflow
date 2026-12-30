@@ -410,7 +410,7 @@ export default function Home() {
             : "Proposal",
         );
       setToast(
-        `Now viewing as ${role === "requester" ? "Pratham · requester" : "Maya · procurement approver"}`,
+        `Now viewing as ${role === "requester" ? "Tanay · requester" : "Maya · procurement approver"}`,
       );
     });
   }
@@ -643,7 +643,7 @@ export default function Home() {
               aria-expanded={personaOpen}
             >
               <span className={`avatar ${isApprover ? "maya" : ""}`}>
-                {isApprover ? "MS" : "PP"}
+                {isApprover ? "MS" : "TA"}
               </span>
               <span>
                 <strong>{session?.user?.name || "Loading workspace"}</strong>
@@ -673,9 +673,9 @@ export default function Home() {
                   onClick={() => switchPersona("requester")}
                   disabled={!!busy}
                 >
-                  <span className="avatar">PP</span>
+                  <span className="avatar">TA</span>
                   <span>
-                    Pratham Prajapati
+                    Tanay Agrawal
                     <small>Submit requests & create orders</small>
                   </span>
                 </button>
@@ -1125,7 +1125,7 @@ export default function Home() {
                   {!workspace.orders.length ? (
                     <Empty
                       title="Your first order starts here"
-                      text="Submit a request, have Maya approve the proposal, then create its purchase order as Pratham."
+                      text="Submit a request, have Maya approve the proposal, then create its purchase order as Tanay."
                     />
                   ) : (
                     <div className="table-scroll">
@@ -1612,7 +1612,7 @@ export default function Home() {
               )}
               <div className="detail-persona">
                 <span className={`avatar ${isApprover ? "maya" : ""}`}>
-                  {isApprover ? "MS" : "PP"}
+                  {isApprover ? "MS" : "TA"}
                 </span>
                 <span>{isApprover ? "Approver" : "Requester"}</span>
                 {session?.demo_auth && (
@@ -1872,7 +1872,7 @@ export default function Home() {
                       <dl>
                         <div>
                           <dt>Requested by</dt>
-                          <dd>Pratham Prajapati</dd>
+                          <dd>Tanay Agrawal</dd>
                         </div>
                         <div>
                           <dt>Department</dt>
@@ -1940,7 +1940,7 @@ export default function Home() {
                     </h3>
                     <p>
                       {isApprover
-                        ? "Compare the offers, explain a different choice, then approve the exact proposal. This comparison and your reason are also visible to Pratham."
+                        ? "Compare the offers, explain a different choice, then approve the exact proposal. This comparison and your reason are also visible to Tanay."
                         : "See the same supplier comparison Maya reviews, including the selected offer, prices, delivery, and exclusion reasons."}
                     </p>
                   </div>
@@ -2042,7 +2042,7 @@ export default function Home() {
                         />
                       </label>
                       <p>
-                        Required when changing the selection. Pratham will see
+                        Required when changing the selection. Tanay will see
                         your explanation. Approval remains a separate step.
                       </p>
                     </div>
@@ -2125,7 +2125,7 @@ export default function Home() {
                                       offer_id: offer.id,
                                       reason: selectionReason.trim(),
                                     },
-                                    "Supplier choice shared with Pratham",
+                                    "Supplier choice shared with Tanay",
                                   )
                                 }
                               >
@@ -2159,7 +2159,7 @@ export default function Home() {
                         onChange={(e) => setReviewNote(e.target.value)}
                         rows={2}
                         maxLength={1000}
-                        placeholder="Add a note to share with Pratham…"
+                        placeholder="Add a note to share with Tanay…"
                       />
                     </label>
                   )}
@@ -2319,7 +2319,7 @@ export default function Home() {
                         disabled={!!busy}
                         onClick={() => switchPersona("requester")}
                       >
-                        Continue as Pratham
+                        Continue as Tanay
                         <ArrowRight size={15} />
                       </button>
                     )

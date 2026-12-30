@@ -9,7 +9,7 @@ from app.db import Budget, Offer, PurchaseRequest
 from app.schemas import NewRequest, Spec
 from app.service import ProcurementService
 
-OWNER = 'pratham@procureflow.demo'
+OWNER = 'tanay@procureflow.demo'
 REVIEWER = 'maya@procureflow.demo'
 REASON = 'Orbit delivers two days earlier, leaving time for the team to set up the laptops.'
 

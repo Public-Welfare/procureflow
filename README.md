@@ -72,10 +72,10 @@ Dates in the UI examples are generated relative to today. Use a future deadline 
 
 ## Two-minute demo
 
-1. As **Pratham**, choose **New request**, select the Laptops example, and prepare a proposal.
+1. As **Tanay**, choose **New request**, select the Laptops example, and prepare a proposal.
 2. Inspect the comparison highlights on **Proposal**, then open **Supplier comparison** for the side-by-side price, delivery, stock, RAM, and eligibility table. The cheapest unapproved supplier is excluded.
 3. Choose **Review as Maya**. The comparison opens automatically. Maya can keep the recommendation or explain her reason and choose a different eligible offer with **Use this offer**. Changing the supplier creates a new proposal revision and still requires approval. Approve that exact proposal and optionally add a note.
-4. Choose **Continue as Pratham**. The selected supplier, Maya's reason, and her approval note are visible on the proposal; the same comparison remains available. Then **Create purchase order**.
+4. Choose **Continue as Tanay**. The selected supplier, Maya's reason, and her approval note are visible on the proposal; the same comparison remains available. Then **Create purchase order**.
 5. Download the order. Inspect **Activity trail**, then refresh the page or restart the backend to demonstrate persistence.
 
 Alternative failure demo: after approval, simulate a selected-supplier outage. Checkout refuses the stale proposal and moves the request to **Needs fresh proposal**. Replan, inspect the alternative vendor, get fresh approval, and finish. Restore a supplier in **Suppliers**. The simulation affects synthetic availability only.

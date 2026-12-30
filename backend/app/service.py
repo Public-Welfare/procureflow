@@ -288,4 +288,4 @@ class ProcurementService:
             NewRequest(title='Monitors for the design studio', description=f'We need 8 monitors for the Mumbai office under INR 250000, delivered before {deadline}.', department='Design'),
             NewRequest(title='Seating for the operations floor', description='We need office chairs for the Pune office.', department='Operations'),
         ]:
-            self.create(data, 'pratham@procureflow.demo')
+            self.create(data, 'tanay@procureflow.demo')
