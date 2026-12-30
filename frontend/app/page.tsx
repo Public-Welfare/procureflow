@@ -1287,7 +1287,7 @@ export default function Home() {
               <footer className="page-footer">
                 <a
                   className="footer-feedback"
-                  href="https://github.com/Navigam1108/procureflow/issues/new?template=demo-feedback.yml"
+                  href="https://github.com/Public-Welfare/procureflow/issues/new?template=demo-feedback.yml"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

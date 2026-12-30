@@ -14,8 +14,7 @@ short_description: Supplier comparison, approvals, and sandbox orders
 A procurement portfolio demo built with Next.js, FastAPI, and LangGraph.
 Compare suppliers, review a proposal as Maya, approve it, and create a sandbox purchase order.
 
-[Source code](https://github.com/Navigam1108/procureflow)
-| [Open fullscreen](https://navigam-procureflow.hf.space)
+[Source code](https://github.com/Public-Welfare/procureflow)
 
 ## Deployment
 
